@@ -1,0 +1,20 @@
+{
+  "name": "Straw Hat Saga",
+  "short_name": "StrawHatSaga",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#87CEEB",
+  "theme_color": "#FF0000",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABfUlEQVRYR+2XsU4CURRFz9f0pAOI4QkYqgEgZmg3yQBKbIg+AD+gkKRNKkR5h4gvZ0MKnlnOzs/Nzcg4k1Pz8p3uIoogZgTewEcO8V7lA7gib6M1UP4J0hB9r9zX7+K7AInAF6oY2AdCDwE5MrqjwD7AVxg5ftXIEOgX4G+9dY9gCbC/YdZDSINL5wACr6uL+4grxCkP1NjU5hw8gh+5K4tIC+TPAh+Q0K+0THAD8bT1B9waYF0CXO0MHd5+7r2J9qwBeAXKjuc1VtGZwJoAgKf4k4y+R7RjBaZzAxwFvSDn9QHZ2zq8mGwS0+fAB/gGfx0lpgQyM5e7JG+9JQqXhP1y7cK1qzN0DPdJmI0LXv4XWZ6BAAAAABJRU5ErkJggg==",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABfUlEQVRYR+2XsU4CURRFz9f0pAOI4QkYqgEgZmg3yQBKbIg+AD+gkKRNKkR5h4gvZ0MKnlnOzs/Nzcg4k1Pz8p3uIoogZgTewEcO8V7lA7gib6M1UP4J0hB9r9zX7+K7AInAF6oY2AdCDwE5MrqjwD7AVxg5ftXIEOgX4G+9dY9gCbC/YdZDSINL5wACr6uL+4grxCkP1NjU5hw8gh+5K4tIC+TPAh+Q0K+0THAD8bT1B9waYF0CXO0MHd5+7r2J9qwBeAXKjuc1VtGZwJoAgKf4k4y+R7RjBaZzAxwFvSDn9QHZ2zq8mGwS0+fAB/gGfx0lpgQyM5e7JG+9JQqXhP1y7cK1qzN0DPdJmI0LXv4XWZ6BAAAAABJRU5ErkJggg==",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
